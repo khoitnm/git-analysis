@@ -68,3 +68,6 @@ application-local*.properties
 application-local*.yml
 /report
 **/gg/jte/generated/**
+
+# private names for scripts/check_portability.py
+.skill-lint-private-terms
